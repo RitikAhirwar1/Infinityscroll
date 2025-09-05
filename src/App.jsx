@@ -10,11 +10,11 @@ function App() {
 
   return (
     <>
-    {/* <Counter/> */}
+    <Counter/>
     <Todo/>
     <Cricket/>
     <Posts/>
-    {/* <InfinitePosts/> */}
+    <InfinitePosts/>
     <Timer/>
 
     </>
